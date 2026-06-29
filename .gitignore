@@ -1,0 +1,37 @@
+# ===== Environment & Secrets =====
+server/.env
+*.env
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ===== Audio Recordings =====
+server/recordings/*.wav
+server/recordings/*.mp3
+
+# ===== Arduino / ESP32 Build Artifacts =====
+*.elf
+*.bin
+*.hex
+*.map
+build/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.suo
+*.user
